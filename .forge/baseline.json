@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "5d9d2f697a751da9deb27adadd3b2260983a7767395eb1956cbc15b761390de1"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "e9531fba7ef299c362676b967da512f0f5606bdeed2e34c053e9a40450612a6d"
+    },
+    {
+      "path": ".antigravity-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "e76b5f5d36d85d5281fe5aa3ded905c7213a54047a07d82c407df76a33283267"
+    },
+    {
+      "path": "package.json",
+      "owner": "shared",
+      "sha256": "75e4f136b4d6b7da3a5b485353b4e7c60def9c07928e390426e495bd3946f810"
+    },
+    {
+      "path": "vendor.json",
+      "owner": "shared",
+      "sha256": "2edd29150932f9bc2d5d8e975805f1e266ff0e666846860d84cddf703dd2f63a"
+    },
+    {
+      "path": "scripts/check-lifecycle.mts",
+      "owner": "shared",
+      "sha256": "90b67132692798b1a18e885f36c78a27dfbd3dbfb07818d83312705477e7f098"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "owner": "shared",
+      "sha256": "3db12a536ee837c80b23363e9d19a08df85ab9016ea1b541a7f427747bebb6f5"
+    },
+    {
+      "path": ".githooks/pre-push",
+      "owner": "shared",
+      "sha256": "803d681fbfb18c5c26b47a1971c746d1b6a28f2e9e958f6e0905880d8d016cf6"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "owner": "shared",
+      "sha256": "9916d596d6fcbb637846724afdf731a012034d1773096f82879c3eecffb7aa23"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "owner": "shared",
+      "sha256": "4ffed38b3b56352bbc050e1e21039da174dfc7ce443230f60258389824e4c921"
+    },
+    {
+      "path": ".github/workflows/vendor.yml",
+      "owner": "shared",
+      "sha256": "086a03d4a413f75b464f21ce6934ee88706002ed93db702fb05e57f640296ec5"
+    },
+    {
+      "path": ".github/workflows/forge-check.yml",
+      "owner": "shared",
+      "sha256": "71555d4afd1fd18d6968d75b81999d6ceb7d5761928d2aef98c578e5bef0714b"
+    },
+    {
+      "path": "docs/index.md",
+      "owner": "plugin",
+      "sha256": "304f1f442c7b3bd45d46bf6338d201e48facb5974d838a06c1a17e562bfa9dec"
+    },
+    {
+      "path": ".rules/config.json",
+      "owner": "rulebook",
+      "sha256": "448d605b421344b18a33e821f02e1010cc084907e4ce888c9b7ff0facb07de26"
+    }
+  ]
+}

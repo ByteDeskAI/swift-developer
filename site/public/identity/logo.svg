@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="128" viewBox="0 0 160 128" role="img" aria-label="Swift Developer">
+<defs>
+<linearGradient id="rim" x2=".25" y2="1"><stop stop-color="#92cbff"/><stop offset=".27" stop-color="#428dff"/><stop offset="1" stop-color="#114edb"/></linearGradient>
+<linearGradient id="face" x2=".65" y2="1"><stop stop-color="#183773"/><stop offset="1" stop-color="#06102c"/></linearGradient>
+<linearGradient id="heat" x2=".2" y2="1"><stop stop-color="#ffae56"/><stop offset="1" stop-color="#ff620c"/></linearGradient>
+</defs><g transform="translate(0 -7)"><rect x="26" y="22" width="108" height="104" rx="15" fill="#0a3aa8"/>
+<rect x="26" y="16" width="108" height="104" rx="15" fill="url(#rim)"/>
+<rect x="32" y="22" width="96" height="92" rx="10" fill="url(#face)"/>
+<g transform="translate(44 32)"><path d="M18 4H48V18H20V29H54L66 41V56L54 68H6V54H52V43H18L6 31V16Z" fill="url(#rim)"/><path d="M52 4H66V18H52Z" fill="url(#heat)"/></g></g>
+</svg>

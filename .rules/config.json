@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "initialized": true,
+  "scope": "project",
+  "harnesses": [
+    "claude",
+    "codex",
+    "antigravity"
+  ],
+  "agentsMdMode": "generated",
+  "claudeOnDemand": "skill",
+  "claudeManual": "skill",
+  "codexIndex": true,
+  "hubs": [
+    {
+      "enabled": true,
+      "name": "rulebook-global-hub",
+      "remote": "https://github.com/ryanhelms/rulebook-global-hub.git",
+      "packs": [
+        "plugin-full"
+      ],
+      "include": [],
+      "exclude": []
+    }
+  ],
+  "claudeShim": "rules"
+}

@@ -1,0 +1,106 @@
+{
+  "name": "swift-developer",
+  "displayName": "Swift Developer",
+  "version": "0.1.0",
+  "headline": "Swift Developer for agent harnesses",
+  "summary": "Guidance for coding agents on Swift architecture, design tokens, testing and tooling, with Swift rules for Rulebook.",
+  "posterAlt": "An orange design token fits into a blue S between a code editor and three passing checks.",
+  "marketplace": "Helms-AI/marketplace",
+  "marketplaceAlias": "helms-ai",
+  "repository": "https://github.com/Helms-AI/swift-developer",
+  "license": "MIT",
+  "customDomain": "swift-developer.helms.ai",
+  "harnesses": [
+    {
+      "id": "claude",
+      "label": "Claude Code",
+      "harnessPrompt": "Install Swift Developer in Claude Code from Helms-AI/marketplace.",
+      "command": "/plugin install swift-developer --marketplace Helms-AI/marketplace",
+      "note": "Restart Claude Code after install."
+    },
+    {
+      "id": "codex",
+      "label": "OpenAI Codex",
+      "harnessPrompt": "Add the Helms-AI/marketplace repository from GitHub to Codex as a plugin marketplace.",
+      "command": "codex plugin marketplace add https://github.com/Helms-AI/marketplace",
+      "note": "Enable swift-developer@helms-ai in /plugins."
+    },
+    {
+      "id": "antigravity",
+      "label": "Google Antigravity",
+      "harnessPrompt": "Copy swift-developer from the marketplace checkout to ~/.gemini/config/plugins/swift-developer.",
+      "command": "cp -R plugins/swift-developer ~/.gemini/config/plugins/swift-developer",
+      "note": "Ships native Antigravity plugin and MCP manifests."
+    }
+  ],
+  "capabilities": [
+    {
+      "kind": "skill",
+      "name": "swift-architecture",
+      "summary": "Structure Swift and SwiftUI code. Use when designing or refactoring state ownership, Observation, environment "
+    },
+    {
+      "kind": "skill",
+      "name": "swift-design-tokens",
+      "summary": "Theme a SwiftUI or AppKit interface from design tokens. Use when building a theme model, styled controls (Butt"
+    },
+    {
+      "kind": "skill",
+      "name": "swift-developer",
+      "summary": "Start here for any Swift, SwiftUI or AppKit work. Points to the right Swift skill for architecture, design tok"
+    },
+    {
+      "kind": "skill",
+      "name": "swift-rules",
+      "summary": "Add or update the Swift rules in a project that uses Rulebook. Use when asked to set up, initialize, install, "
+    },
+    {
+      "kind": "skill",
+      "name": "swift-testing",
+      "summary": "Test Swift code. Use when writing or fixing unit tests, SwiftUI snapshot or structure tests, parameterised tes"
+    },
+    {
+      "kind": "skill",
+      "name": "swift-tooling",
+      "summary": "Set up or fix Swift project tooling. Use for swift-format, SwiftLint and custom lint rules, API-break checks, "
+    }
+  ],
+  "quickstart": [
+    {
+      "title": "Install website packages from GitHub Packages",
+      "harnessPrompt": "Install the website dependencies from GitHub Packages with my GitHub CLI credentials without showing my token.",
+      "command": "NODE_AUTH_TOKEN=$(gh auth token) npm --prefix site install"
+    },
+    {
+      "title": "Preview the plugin site locally",
+      "harnessPrompt": "Start the website development server locally and give me its URL.",
+      "command": "npm --prefix site run dev"
+    },
+    {
+      "title": "Verify types, tests and production build",
+      "harnessPrompt": "Check the website types, run the tests and build the site. Stop on the first failure.",
+      "command": "npm --prefix site run typecheck && npm --prefix site test && npm --prefix site run build",
+      "steps": [
+        {
+          "harnessPrompt": "Check the website’s TypeScript types.",
+          "command": "npm --prefix site run typecheck"
+        },
+        {
+          "harnessPrompt": "Run the website tests.",
+          "command": "npm --prefix site test"
+        },
+        {
+          "harnessPrompt": "Build the website for production.",
+          "command": "npm --prefix site run build"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "summary": "Initial versioned release of Swift Developer (swift-developer) with Cloudflare static website."
+    }
+  ]
+}

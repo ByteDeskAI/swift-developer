@@ -1,0 +1,168 @@
+{
+  "version": 2,
+  "resolvedOrder": [
+    "rulebook-global-hub"
+  ],
+  "pulledAt": "2026-12-14T18:36:35.818Z",
+  "hubs": {
+    "rulebook-global-hub": {
+      "direct": true,
+      "via": [],
+      "parents": [],
+      "remote": "https://github.com/ryanhelms/rulebook-global-hub.git",
+      "commit": "c109a071dc4e5124a8f5a6f9d1046b13beda6797",
+      "packs": [
+        "plugin-full"
+      ],
+      "requiredPacks": [],
+      "include": [],
+      "exclude": []
+    }
+  },
+  "files": {
+    "hub/rulebook-global-hub/global/core.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/core.md",
+      "kind": "rule",
+      "sha256": "656bbaac8de60e7bdb1d2068a36e4cc29632780f55a7e7a22a15b0d6585549e9",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/docs-code-parity.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/docs-code-parity.md",
+      "kind": "rule",
+      "sha256": "5f6b38db7a218b89466831304d1a38139b510c375663d4cf44132540689d376d",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/documentation-standard.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/documentation-standard.md",
+      "kind": "rule",
+      "sha256": "f28cc701052b1b8a1918e4715871cc821aee5ce100891b13b878e4c56d5cf8f5",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/git-worktrees.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/git-worktrees.md",
+      "kind": "rule",
+      "sha256": "b9a395325d5624bbbc6c581cc5cb017441bdedfed36b96454ea063eecaa50423",
+      "locked": true,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/security-no-secrets.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/security-no-secrets.md",
+      "kind": "rule",
+      "sha256": "5e6aff931b95e80021415405a1ad8d090eeb24c273b5c7bd3b775dd41a74bb76",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/strict-typing-and-design-patterns.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/strict-typing-and-design-patterns.md",
+      "kind": "rule",
+      "sha256": "58d3ca4f959ff87377c7ccb3c7b426be30f2eb29628d448b3f22519e423d1ee6",
+      "locked": true,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/global/test-coverage.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/global/test-coverage.md",
+      "kind": "rule",
+      "sha256": "8f045c82005fd3cc32d9c439363a972c0004a5e43b19fb3dbf36a9e269521c13",
+      "locked": true,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/policies/git-guardrails.json": {
+      "hub": "rulebook-global-hub",
+      "source": "policies/git-guardrails.json",
+      "kind": "policy",
+      "sha256": "43f9579172c26adef70639d50c579eac8ef3de91ecba85bd3b171273d5439929",
+      "locked": true,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/stacks/helms-console-ui.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/stacks/helms-console-ui.md",
+      "kind": "rule",
+      "sha256": "60e47c338b9b211ab8ec14e97d9530dc8ba161c271b255b132c4bdb4d5834fb6",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/stacks/plugin-authoring.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/stacks/plugin-authoring.md",
+      "kind": "rule",
+      "sha256": "48ec725c7ded4281a94fdb025c69f10444c0eb5f7d8808c31f6a038d6d551788",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/stacks/react-vite-plugin-site.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/stacks/react-vite-plugin-site.md",
+      "kind": "rule",
+      "sha256": "93118af5611faa9f8c526eaf80390674abf90ebfee0343e5edcc31bd73798a03",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/cloudflare-static-deploy.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/cloudflare-static-deploy.md",
+      "kind": "rule",
+      "sha256": "80a1f3a61634ec3d1d5912fe7ec894b18ba280fd78d00f5af44294c3aedc1563",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/git-branching.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/git-branching.md",
+      "kind": "rule",
+      "sha256": "3c7fc994bc8e0f63c08231a9ff4beb294cd8dd7e453380a5bca3c58692076e74",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/marketplace-vendoring.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/marketplace-vendoring.md",
+      "kind": "rule",
+      "sha256": "696c9a322d3d67f8c261f1e2cef2640c9400339b48399de7ce46cf1d5718e99d",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/okf-documentation.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/okf-documentation.md",
+      "kind": "rule",
+      "sha256": "5e9c439f9093959dce52897f5cc419fd67e0dab5e8623ac8c4aaeea03a376ca9",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/pre-commit-docs-sync.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/pre-commit-docs-sync.md",
+      "kind": "rule",
+      "sha256": "76fbae0dd867268030f75e70dd4baaae63f8864d40d92b8f5fbe1fa86107d8cc",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/release-and-versioning.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/release-and-versioning.md",
+      "kind": "rule",
+      "sha256": "f00fe12ef88819170887fc1474d4e0c9c986cb0bf9a232e0cb1363b7b7acd88b",
+      "locked": false,
+      "viaHubs": []
+    },
+    "hub/rulebook-global-hub/workflows/rulebook-sync-ci.md": {
+      "hub": "rulebook-global-hub",
+      "source": "rules/workflows/rulebook-sync-ci.md",
+      "kind": "rule",
+      "sha256": "9bde9bdf8911c67402f9de7acd9462b7cdfb816f8a365ad9917216fbab3207c9",
+      "locked": false,
+      "viaHubs": []
+    }
+  }
+}

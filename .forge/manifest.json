@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "plugin": "swift-developer",
+  "version": "0.1.0",
+  "forgeVersion": "1.0.0",
+  "templateRevision": null,
+  "capabilities": {
+    "harnesses": [
+      "claude",
+      "codex",
+      "antigravity"
+    ],
+    "site": false,
+    "docs": true,
+    "ci": true,
+    "deploy": false,
+    "vendor": true,
+    "rulebook": true,
+    "hooks": true,
+    "spi": false
+  }
+}
