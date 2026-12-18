@@ -1,12 +1,12 @@
 {
   "name": "swift-developer",
   "version": "0.1.0",
-  "description": "Swift architecture, design-token, testing and tooling guidance for coding agents, with Rulebook rules for Swift projects.",
+  "description": "ByteDeskAI · Swift Developer — Guide coding agents through Swift architecture, design and testing decisions.",
   "author": {
     "name": "Helms-AI"
   },
-  "repository": "https://github.com/Helms-AI/swift-developer",
-  "homepage": "https://github.com/Helms-AI/swift-developer",
+  "repository": "https://github.com/ByteDeskAI/swift-developer",
+  "homepage": "https://bytedesk.ai/open-source/swift-developer",
   "license": "MIT",
   "keywords": [
     "swift-developer",
